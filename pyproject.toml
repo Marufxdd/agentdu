@@ -30,3 +30,7 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[project.urls]
+Homepage = "https://github.com/Marufxdd/agentdu"
+Repository = "https://github.com/Marufxdd/agentdu"
